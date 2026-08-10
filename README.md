@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Supriya Singh</h1>
-<h3 align="center">Senior Data & AI Engineer | Microsoft Fabric | Azure | Databricks | Snowflake | GenAI & RAG Systems</h3>
+<h3 align="center">Senior Data & AI Engineer | Microsoft Fabric | Azure | Databricks | Snowflake | GenAI & RAG Systems |Serving Notice Period </h3>
 
 
 ---
@@ -14,7 +14,7 @@
 - 🎓 Databricks Certified: **Gen AI Fundamentals** & **AI Agent Fundamentals**
 - 📍 Based in Thane, Mumbai, India
 - 💼 [LinkedIn](https://www.linkedin.com/in/supriyasingh13/)
--  Serving Notice Period
+
 
 ---
 
