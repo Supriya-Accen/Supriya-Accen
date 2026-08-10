@@ -14,6 +14,7 @@
 - 🎓 Databricks Certified: **Gen AI Fundamentals** & **AI Agent Fundamentals**
 - 📍 Based in Thane, Mumbai, India
 - 💼 [LinkedIn](https://www.linkedin.com/in/supriyasingh13/)
+-  Serving Notice Period
 
 ---
 
